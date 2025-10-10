@@ -1,64 +1,92 @@
-Portfólio Pessoal - Pedro Rodrigues
-Este é o repositório do meu portfólio pessoal, uma página única (single-page) desenvolvida para apresentar minhas habilidades, experiência profissional e projetos. O site foi criado com foco em um design limpo, responsivo e com funcionalidades interativas para proporcionar uma ótima experiência ao visitante.
+# 💼 Portfólio Pessoal — Pedro Rodrigues
 
-🔗 Acesse a versão ao vivo:  https://pedrorzd.github.io/portifolioJS/
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7E01D?style=for-the-badge&logo=javascript&logoColor=black)
+![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
-✨ Funcionalidades Principais
-Alternador de Tema: O site possui um modo Claro e um modo Escuro, permitindo que o usuário escolha sua preferência visual. A escolha é salva no navegador (localStorage), então o tema selecionado persiste em visitas futuras.
+Bem-vindo(a) ao repositório do meu portfólio pessoal! Este é um projeto **single-page** criado para apresentar minhas habilidades, projetos e experiência profissional de uma forma moderna e interativa.
 
-Design Responsivo: A interface se adapta perfeitamente a diferentes tamanhos de tela, garantindo uma boa usabilidade em desktops, tablets e smartphones.
+O site foi desenvolvido com foco em um design limpo, responsivo e em uma experiência de usuário agradável.
 
-Formulário de Contato Funcional: Um formulário de contato integrado com a API do EmailJS, que envia as mensagens diretamente para o meu e-mail sem a necessidade de um backend próprio.
+🔗 **Acesse a versão ao vivo:** [pedrorzd.github.io/portifolioJS/](https://pedrorzd.github.io/portifolioJS/)
 
-Interface Moderna: Utilização de efeitos visuais como backdrop-filter (efeito de vidro fosco) e sombras (box-shadow) para criar uma hierarquia visual e uma estética agradável.
+---
 
-Navegação Single-Page: Links de navegação que levam o usuário suavemente para as seções correspondentes na mesma página.
+## ✨ Funcionalidades Principais
 
-🛠️ Tecnologias Utilizadas
-O projeto foi construído utilizando as seguintes tecnologias:
+-   🌗 **Alternador de Tema:** Permite ao usuário escolher entre o **modo claro** e o **modo escuro**. A preferência é salva no `localStorage` do navegador, mantendo a escolha em visitas futuras.
+-   📱 **Design Totalmente Responsivo:** O layout se adapta perfeitamente a diferentes tamanhos de tela, como desktops, tablets e smartphones.
+-   📬 **Formulário de Contato Funcional:** Integrado com o **EmailJS**, permite que os visitantes enviem mensagens diretamente para o seu e-mail, sem a necessidade de um backend.
+-   🧭 **Navegação Suave:** Implementação de uma navegação single-page com rolagem animada, que guia o usuário pelas seções do site de forma fluida.
+-   🎨 **Interface Moderna:** Utilização de efeitos visuais sutis como `box-shadow` e `backdrop-filter` para criar uma estética elegante e profissional.
 
-HTML5: Para a estruturação semântica do conteúdo.
+---
 
-CSS3: Para a estilização, utilizando recursos modernos como:
+## 🛠️ Tecnologias Utilizadas
 
-Flexbox para o layout.
+Este projeto foi construído utilizando tecnologias web fundamentais:
 
-Variáveis CSS (Custom Properties) para facilitar a troca de temas.
+| Tecnologia        | Função                                                                                    |
+| ----------------- | ----------------------------------------------------------------------------------------- |
+| **HTML5** | Estruturação semântica do conteúdo.                                                       |
+| **CSS3** | Estilização, layout com **Flexbox**, **variáveis CSS** e **media queries** para responsividade. |
+| **JavaScript** | Interatividade, manipulação do DOM, e lógica do alternador de tema.                       |
+| **EmailJS** | Serviço para envio de e-mails a partir do frontend, sem a necessidade de um servidor.     |
 
-Media Queries para a responsividade.
+---
 
-JavaScript (ES6+): Para a interatividade da página, incluindo:
+## 🚀 Como Executar o Projeto
 
-Manipulação do DOM para a troca de tema.
+Para visualizar o projeto localmente, siga estes passos simples:
 
-Uso do localStorage para persistência de dados.
+1.  **Clone o repositório:**
+    ```bash
+    git clone [https://github.com/pedrorzd/portifolioJS.git](https://github.com/pedrorzd/portifolioJS.git)
+    ```
 
-Captura e envio de eventos do formulário.
+2.  **Navegue até o diretório do projeto:**
+    ```bash
+    cd portifolioJS
+    ```
 
-EmailJS: Uma plataforma externa que permite o envio de e-mails do lado do cliente (client-side) de forma simples e segura.
+3.  **Abra o arquivo `index.html` no seu navegador de preferência.**
 
-📂 Estrutura do Projeto
-⚙️ Configuração do Formulário (EmailJS)
-Para que o formulário de contato funcione em sua própria versão deste projeto, é necessário configurar o EmailJS. O código já está pronto, mas você precisa criar sua conta e substituir as chaves.
+E pronto! O site estará funcionando na sua máquina.
 
-Acesse o site do  e crie uma conta gratuita.
+---
 
-Adicione um novo serviço de e-mail (ex: Gmail).
+### ⚙️ Configuração do Formulário de Contato
 
-Crie um novo template de e-mail.
+Para que o formulário de contato funcione na sua própria versão do projeto, você precisa configurar suas credenciais do EmailJS:
 
-No arquivo emailJs.js, substitua as seguintes informações pelas suas:
+1.  Crie uma conta gratuita no site do [EmailJS](https://www.emailjs.com/).
+2.  Adicione um serviço de e-mail (como o Gmail).
+3.  Crie um novo template de e-mail.
+4.  No arquivo `emailJs.js`, substitua as chaves de exemplo pelas suas credenciais encontradas no painel do EmailJS:
 
-publicKey: Sua Public Key, encontrada nas configurações da sua conta.
+    ```javascript
+    // Exemplo dentro de emailJs.js
+    emailjs.init({
+      publicKey: "SUA_PUBLIC_KEY_AQUI",
+    });
+    
+    // ...
+    
+    emailjs.send("SEU_SERVICE_ID_AQUI", "SEU_TEMPLATE_ID_AQUI", templateParams)
+    ```
 
-service_pd26d5h: O ID do serviço de e-mail que você adicionou.
+---
 
-template_1rvdc3i: O ID do template de e-mail que você criou.
+## 👨‍💻 Autor
 
-✒️ Autor
-Pedro Rodrigues
+Desenvolvido por **Pedro Rodrigues**.
 
-GitHub: 
+-   **GitHub:** [@pedrorzd](https://github.com/pedrorzd)
+-   **LinkedIn:** https://www.linkedin.com/in/pedro-rodrigs)]
 
-📄 Licença
-Este projeto está sob a licença MIT.
+---
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.

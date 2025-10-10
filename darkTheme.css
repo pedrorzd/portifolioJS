@@ -213,8 +213,9 @@ footer h2 {
     margin-bottom: 16px;
 }
 footer .navegation-menu {
-    flex-direction: column;
-    align-items: center; gap: 12px;
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
 }
 
 #contact-form {

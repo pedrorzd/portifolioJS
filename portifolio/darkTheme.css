@@ -1,0 +1,368 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* 1. Variáveis para o Tema Claro (Padrão) */
+:root {
+    --cor-texto-principal: #222222;
+    --cor-texto-link: #0056b3;
+    --cor-fundo-body: url('./imgs/pexels-codioful-7135056.webp');
+    --cor-fundo-blur: rgba(255, 255, 255, 0.66);
+    --cor-fundo-nav-item: rgba(0, 0, 0, 0.1);
+    --cor-fundo-nav-hover: rgba(0, 0, 0, 0.2);
+    --cor-fundo-artigo: rgba(0, 0, 0, 0.05);
+    --cor-borda-footer: rgba(0, 0, 0, 0.3);
+}
+
+/* 2. Sobrescrevendo as variáveis para o Tema Escuro */
+body.dark-mode {
+    --cor-texto-principal: rgb(204, 196, 196);
+    --cor-texto-link: rgb(206, 235, 231);
+    --cor-fundo-body: url('./imgs/monarch-vqRJW5RjNHI-unsplash.webp');
+    --cor-fundo-blur: rgba(70, 65, 65, 0.74);
+    --cor-fundo-nav-item: rgba(255, 255, 255, 0.281);
+    --cor-fundo-nav-hover: rgba(255, 255, 255, 0.199);
+    --cor-fundo-artigo: rgba(255, 255, 255, 0.08);
+    --cor-borda-footer: rgba(255, 255, 255, 0.3);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    color: var(--cor-texto-principal);
+    background-image: var(--cor-fundo-body);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    line-height: 1.6;
+    transition: color 0.4s, background-image 0.4s;
+}
+
+#home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#profile-image{
+    border-radius: 300px;
+    width: 230px;
+    height: 230px;
+}
+
+#principal-tree {
+    width: 95%;
+    padding: 16px;
+    border-radius: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 1;
+}
+
+#blur-effect {
+    width: 100%;
+    padding: 16px;
+    border-radius: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--cor-fundo-blur);
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.30);
+    border-spacing: 3px;
+    backdrop-filter: blur(12px);
+    transition: background-color 0.4s;
+}
+
+#toogle-button {
+    display: flex;
+    justify-content: end;
+    width: 100%;
+    margin-bottom: 24px;
+    margin-top: -8px;
+}
+
+.cssbuttons-io {
+    position: relative;
+    font-family: inherit;
+    font-weight: 500;
+    font-size: 18px;
+    letter-spacing: 0.05em;
+    border-radius: 0.8em;
+    cursor: pointer;
+    border: none;
+    background: linear-gradient(to right, #8e2de2, #4a00e0);
+    color: ghostwhite;
+    overflow: hidden;
+}
+.cssbuttons-io span {
+    position: relative;
+    z-index: 10;
+    transition: color 0.4s;
+    display: inline-flex;
+    align-items: center;
+    padding: 8px;
+}
+.cssbuttons-io::before, .cssbuttons-io::after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+.cssbuttons-io::before {
+    content: "";
+    background:rgb(139, 138, 138);
+    width: 135%; left: -17%;
+    transform: skew(30deg);
+    transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+}
+.cssbuttons-io:hover::before {
+    transform: translate3d(100%, 0, 0);
+}
+.cssbuttons-io:active {
+    transform: scale(0.95);
+}
+
+.navegation-menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    list-style: none;
+}
+nav > ul > li {
+    background-color: var(--cor-fundo-nav-item);
+    padding: 12px 20px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+nav > ul > li:hover {
+    background-color: var(--cor-fundo-nav-hover);
+    transform: translateY(-3px);
+}
+a {
+    text-decoration: none;
+    color: var(--cor-texto-link);
+    font-weight: 600;
+}
+header {
+    margin-bottom: 32px;
+}
+h1, h2, h3 {
+    margin: 16px 0;
+    text-align: center;
+}
+h1 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+h3 {
+    font-size: 1.3rem;
+    font-weight: 500;
+}
+.skills {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    margin: 24px 0;
+    width: 100%;
+}
+.skill-title {
+    text-align: center;
+    margin-bottom: 12px;
+}
+.skill-dots {
+    margin-left: 32px;
+    list-style: disc;
+}
+section {
+    margin: 32px 0;
+    padding: 16px;
+    border-radius: 16px;
+}
+section p {
+    margin: 12px 0;
+    text-align: justify;
+}
+#servicos article {
+    margin: 24px 0;
+    padding: 16px;
+    border-radius: 12px;
+    background-color: var(--cor-fundo-artigo);
+}
+footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid var(--cor-borda-footer);
+    width: 100%;
+}
+footer h2 {
+    margin-bottom: 16px;
+}
+footer .navegation-menu {
+    flex-direction: column;
+    align-items: center; gap: 12px;
+}
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 600px; /* Impede que o formulário fique muito largo em telas grandes */
+    margin: 32px auto 0 auto; /* Centraliza e adiciona espaço no topo */
+    gap: 12px; /* Espaçamento entre os elementos do formulário */
+}
+
+#contact-form label {
+    font-weight: 600;
+    margin-bottom: -5px; /* Aproxima o rótulo do campo */
+}
+
+/* Estilo unificado para os campos de texto e área de mensagem */
+#contact-form input[type="text"],
+#contact-form input[type="email"],
+#contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--cor-fundo-artigo);
+    border: 1px solid var(--cor-borda-footer);
+    border-radius: 8px;
+    color: var(--cor-texto-principal);
+    font-family: "Montserrat", sans-serif;
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Efeito ao focar em um campo */
+#contact-form input[type="text"]:focus,
+#contact-form input[type="email"]:focus,
+#contact-form textarea:focus {
+    outline: none;
+    border-color: var(--cor-texto-link);
+    box-shadow: 0 0 5px rgba(0, 86, 179, 0.5); /* Sombra sutil na cor do link */
+}
+
+#contact-form textarea {
+    min-height: 120px; /* Altura mínima para a caixa de mensagem */
+    resize: vertical; /* Permite que o usuário redimensione verticalmente */
+}
+
+/* Estilo do botão de envio */
+#contact-form input[type="submit"] {
+    cursor: pointer;
+    background-color: var(--cor-fundo-nav-item);
+    color: var(--cor-texto-link);
+    font-weight: 700;
+    font-size: 1rem;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 8px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+#contact-form input[type="submit"]:hover {
+    background-color: var(--cor-fundo-nav-hover);
+    transform: translateY(-2px);
+}
+
+@media (min-width: 768px) {
+
+    #home {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #principal-tree {
+        width: 75%;
+        padding: 32px;
+    }
+    #blur-effect {
+        width: 95%;
+        padding: 32px;
+    }
+    .skills {
+        flex-direction: row;
+        justify-content: space-around;
+    }
+    h1 {
+        font-size: 2.5rem;
+    }
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    #contact-form {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 600px; /* Impede que o formulário fique muito largo em telas grandes */
+        margin: 32px auto 0 auto; /* Centraliza e adiciona espaço no topo */
+        gap: 12px; /* Espaçamento entre os elementos do formulário */
+    }
+
+    #contact-form label {
+        font-weight: 600;
+        margin-bottom: -5px; /* Aproxima o rótulo do campo */
+    }
+
+    /* Estilo unificado para os campos de texto e área de mensagem */
+    #contact-form input[type="text"],
+    #contact-form input[type="email"],
+    #contact-form textarea {
+        width: 100%;
+        padding: 12px;
+        background-color: var(--cor-fundo-artigo);
+        border: 1px solid var(--cor-borda-footer);
+        border-radius: 8px;
+        color: var(--cor-texto-principal);
+        font-family: "Montserrat", sans-serif;
+        font-size: 1rem;
+        transition: border-color 0.3s, box-shadow 0.3s;
+    }
+
+    /* Efeito ao focar em um campo */
+    #contact-form input[type="text"]:focus,
+    #contact-form input[type="email"]:focus,
+    #contact-form textarea:focus {
+        outline: none;
+        border-color: var(--cor-texto-link);
+        box-shadow: 0 0 5px rgba(0, 86, 179, 0.5); /* Sombra sutil na cor do link */
+    }
+
+    #contact-form textarea {
+        min-height: 120px; /* Altura mínima para a caixa de mensagem */
+        resize: vertical; /* Permite que o usuário redimensione verticalmente */
+    }
+
+    /* Estilo do botão de envio */
+    #contact-form input[type="submit"] {
+        cursor: pointer;
+        background-color: var(--cor-fundo-nav-item);
+        color: var(--cor-texto-link);
+        font-weight: 700;
+        font-size: 1rem;
+        border: none;
+        padding: 14px 20px;
+        border-radius: 8px;
+        transition: background-color 0.3s, transform 0.2s;
+    }
+
+    #contact-form input[type="submit"]:hover {
+        background-color: var(--cor-fundo-nav-hover);
+        transform: translateY(-2px);
+    }
+}

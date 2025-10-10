@@ -4,7 +4,7 @@
 :root {
     --cor-texto-principal: #222222;
     --cor-texto-link: #0056b3;
-    --cor-fundo-body: url('./imgs/pexels-codioful-7135056.webp');
+    --cor-fundo-body: url('imgs/pexels-codioful-7135056.webp');
     --cor-fundo-blur: rgba(255, 255, 255, 0.66);
     --cor-fundo-nav-item: rgba(0, 0, 0, 0.1);
     --cor-fundo-nav-hover: rgba(0, 0, 0, 0.2);
@@ -16,7 +16,7 @@
 body.dark-mode {
     --cor-texto-principal: rgb(204, 196, 196);
     --cor-texto-link: rgb(206, 235, 231);
-    --cor-fundo-body: url('./imgs/monarch-vqRJW5RjNHI-unsplash.webp');
+    --cor-fundo-body: url('imgs/monarch-vqRJW5RjNHI-unsplash.webp');
     --cor-fundo-blur: rgba(70, 65, 65, 0.74);
     --cor-fundo-nav-item: rgba(255, 255, 255, 0.281);
     --cor-fundo-nav-hover: rgba(255, 255, 255, 0.199);
